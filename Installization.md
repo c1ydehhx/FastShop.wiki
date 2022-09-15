@@ -30,12 +30,12 @@ docker compose up
 
 當 fastshop 安裝完成後，路徑會預設安裝在 `/etc/fastshop` 內。
 
-此時你需要使用 Python 來運行 Flask 框架，需要運行的程式為 `/etc/fastshop/app.py`。
+此時你需要使用 Python 來運行 Flask 框架，需要運行的程式為 `/etc/fastshop/backend/app.py`。
 
 你可以鍵入以下的指令來開啟程式。
 
 ```
-python3 /etc/fastshop/app.py
+python3 /etc/fastshop/backend/app.py
 ```
 
 此時可以看到軟體出現訊息：

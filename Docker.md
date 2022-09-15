@@ -18,7 +18,7 @@ FastShop 使用 [Docker](https://www.docker.com/) 來設置專案。
 
     
 
-## Project 安裝
+## Project 環境安裝
 
 使用指令來安裝。
 

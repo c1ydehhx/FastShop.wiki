@@ -23,6 +23,5 @@ FastShop 使用 [Docker](https://www.docker.com/) 來設置專案。
 使用指令來安裝。
 
 ```
-docker build -t fastshop
-docker run -it fastshop
+docker compose up
 ```

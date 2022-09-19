@@ -35,7 +35,7 @@ docker compose up
 你可以鍵入以下的指令來開啟程式。
 
 ```
-python3 /etc/fastshop/backend/app.py
+flask --app backend/app:create_app run --host 0.0.0.0 --port 8080
 ```
 
 此時可以看到軟體出現訊息：

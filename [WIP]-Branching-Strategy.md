@@ -2,12 +2,11 @@
 
 # 待討論
 
-- [ ] 有無要規劃版本進行 release
-- [ ] 拆分前後端開發分支，讓他們在 `main` 上才第一次合併的話可能很常需要 hotfix，不過這也取決於我們一個開發週期的工作量，如果增量開發，可以減少分歧出現
+- [ ] 拆分前後端開發分支，讓他們在 `main` 上才第一次合併的話可能很常需要 hotfix，不過這也取決於我們一個開發週期的工作量、前後端的切割程度
 
 # Main branches
 
-以下 branch 會一直存在 (they should be protected)
+以下 branch 會一直存在 (they should be *protected*)
 
 - `main`
 - `frontend`
@@ -17,7 +16,7 @@
 結束了一個週期的功能開發之後會併入 `main`。因為我們的前後端在不同的分支上開發，而我們的開發規模不必要再建立一個 `develope`，
 因此我們容許 `main` 上出現衝突，但須優先修復，盡量保持 production ready。
 
-## Developping branches
+## Development branches
 
 ### 開始新的開發週期
 
@@ -90,7 +89,7 @@ hotfix 分支的命名：`hotfix-{issue number}-{hotfix description}`
 git checkout -b hotfix-11-fix-broken-api
 ```
 
-修復完成後，此 `hotfix` 須併入 `main`, `frontend`, `backend`，來反映給開發中的分支。
+修復完成後，此 `hotfix` 須併入 `main`, `frontend` 及 `backend`，來反映給開發中的分支。
 
 ```bash
 $ git checkout main

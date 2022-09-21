@@ -102,7 +102,7 @@ $ git branch -d hotfix-11-fix-broken-api
 
 ### Branch of feature branches
 
-依照功能的需要在開發時切出的小分支。此類分支不必須要有 issue 或 PR，也不強制 review。
+依照功能的需要在開發時切出的小分支。此類分支不必須要有 issue 或 PR，也不強制 review。可使用 `sqaush` merge。
 
 ---
 

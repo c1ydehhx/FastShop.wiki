@@ -45,28 +45,18 @@ $ git merge --no-ff frontend
 ### 開始開發一個新功能
 
 從 feature list 中挑選一個 feature，然後開一個新的 issue 來描述其細節，接著根據其是前或後端來選擇他從哪個 branch 分支。
-假設要新增「商品搜尋」，其細節應該包含前後端各自需實作的內容：
+假設要新增「商品搜尋」，其細節應該包含前後端各自需實作的內容並進一步標號：
 
 Issue #10
-- [ ] 新增搜尋欄 (frontend)
-- [ ] 新增對資料庫的 `SELECT` SQL (backend)
-- [ ] 提供搜尋 api (backend)
+- [ ] 1. 新增搜尋欄 (frontend)
+- [ ] 2. 新增對資料庫的 `SELECT` SQL (backend)
+- [ ] 3. 提供搜尋 api (backend)
 
-feature 分支的命名：`{issue number}-{sub issue number (if necessary)}-{feature description}`
-
-對前端而言只有一件事要做，因此不需要 sub issue number。先從 `frontend` 切出分支。
-
-```bash
-$ git checkout -b 10-add-search-bar frontend
-```
-
-對後端而言有兩件事情，因此需進行細分標號（按照預期開發順序），即 sub issue number。
-
-1. 新增對資料庫的 `SELECT` SQL
-2. 提供搜尋 api
+feature 分支的命名：`{issue number}-{sub issue number}-{feature description}`
+則在新增對資料庫的 `SELECT` SQL 時，應從 `backend` 切出 `10-2-support-select-sql backend`。
 
 ```bash
-$ git checkout -b 10-1-support-select-sql backend
+$ git checkout -b 10-2-support-select-sql backend
 ```
 
 ### 結束一個新功能的開發
@@ -103,5 +93,17 @@ $ git merge --no-ff hotfix-11-fix-broken-api
 
 $ git branch -d hotfix-11-fix-broken-api
 ```
+
+## Other branches
+
+### 工具修改的 branches
+
+若要調整建置程序、引入新的工具等不相關於 feature 的修改，可在提出 issue 後，依照其作用層級直接從 `main`, `frontend`, `backend`，其命名為 `{issue number}-{description}`。這類分支的合併則同其母分支。
+
+### Branch of feature branches
+
+依照功能的需要在開發時切出的小分支。此類分支不必須要有 issue 或 PR，也不強制 review。
+
+---
 
 *參考自 [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)*

@@ -103,3 +103,5 @@ $ git merge --no-ff hotfix-11-fix-broken-api
 
 $ git branch -d hotfix-11-fix-broken-api
 ```
+
+*參考自 [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)*

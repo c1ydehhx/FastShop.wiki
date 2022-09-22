@@ -104,6 +104,11 @@ $ git branch -d hotfix-11-fix-broken-api
 
 依照功能的需要在開發時切出的小分支。此類分支不必須要有 issue 或 PR，也不強制 review。可使用 `sqaush` merge。
 
+```bash
+$ git checkout 10-2-support-select-sql
+$ git merge --squash refactor-sql-class
+```
+
 ---
 
-*參考自 [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)*
+參考自 [A successful git branching model](https://nvie.com/posts/a-successful-git-branching-model/)

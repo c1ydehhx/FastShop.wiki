@@ -74,3 +74,7 @@
 - 程式碼風格有遵循規範
 
 確保有 review 過被指派的**每一行**、看過**上下文**，並且有**提升程式碼品質**，也記得稱讚設計者做的**好事**。
+
+---
+
+參考自 [Google: How to do a code review](https://google.github.io/eng-practices/review/reviewer/)

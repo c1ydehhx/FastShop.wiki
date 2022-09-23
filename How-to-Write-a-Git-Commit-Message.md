@@ -30,7 +30,7 @@
 
 ## 5. 標題應使用祈使語氣
 
-講重點。Git 本身也使用祈使語氣，如 *Merge branch 'feature' into 'develope'*。
+講重點。Git 本身也使用祈使語氣，如 *Merge branch 'feature'*。
 
 有個快速的檢驗方式，標題應該要能放入以下句子中：
 

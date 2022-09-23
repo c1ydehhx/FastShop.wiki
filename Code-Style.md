@@ -23,3 +23,9 @@ Python 是弱型別語言，很多時候我們不能輕易確定函式的回傳�
 ```bash
 $ mypy {source_file_or_directory}
 ```
+
+## JavaScript
+
+### Formatter
+
+使用 [Google JavaScript Coding Style](https://google.github.io/styleguide/jsguide.html)

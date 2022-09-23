@@ -17,6 +17,12 @@ main -> develope
 - `frontend`
 - `backend`
 
+<details>
+  <summary> 啟用的分支保護設定 (<i>click to expand</i>)</summary>
+
+![the settings page of branch protection](https://user-images.githubusercontent.com/52515370/191876548-8c9f98a1-a5f9-4cd1-805d-bea45fbdd027.png)
+</details>
+
 所有併入 `main` 與 `develope` 的動作都必須經過 pull request 和 2 位以上的 reviewer approve。
 結束了一個週期的功能開發之後會併入 `develope`，進行整合測試，當通過後達成 release 的標準，才可併入 `main`，並將 major 或 minor 編號加 1。
 

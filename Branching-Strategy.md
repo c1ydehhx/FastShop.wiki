@@ -107,9 +107,9 @@ $ git branch -d hotfix-11-fix-broken-api
 
 ## Other branches
 
-### 工具修改的 branches
+### 非功能性修改的 branches
 
-若要調整建置程序、引入新的工具等不相關於 feature 的修改，可在提出 issue 後，依照其作用層級直接從 `develope`, `frontend`, `backend` 切出，其命名為 `{issue number}-{description}`。這類分支的合併規範同其母分支。
+若要調整建置程序、引入新的工具或重構等不相關於 feature 的修改，可在提出 issue 後，依照其作用層級直接從 `develope`, `frontend`, `backend` 切出，其命名為 `{issue number}-{description}`。這類分支的合併規範同其母分支。
 
 ### Branch of feature branches
 

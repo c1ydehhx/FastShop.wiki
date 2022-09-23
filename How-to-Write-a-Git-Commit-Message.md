@@ -1,6 +1,6 @@
-一個 commit message 由標題 (subject) 和內文 (body) 組成
-
 # The seven rules of a great Git commit message
+
+一個 commit message 由標題 (subject) 和內文 (body) 組成。
 
 1. 標題和內文之間**應該**空一行
 2. 標題的長度**不應該**超過 50 個字元
@@ -12,13 +12,17 @@
 
 ## 1. 標題和內文之間應該空一行
 
-讓 `git log --oneline` 與 `git shortlog` 能簡潔地顯示出標題。
+讓 `git log --oneline` 與 `git shortlog` 等檢視工具能簡潔地顯示出標題。
 
 ## 2. 標題的長度不應該超過 50 個字元
 
 **必須**少於 72 個字元。
 
 過長的標題會讓 GitHub 無法完全顯示，同時很可能代表這次 commit 做了太多事情。
+
+## 3. 標體的開頭應該大寫
+
+約定成俗。
 
 ## 4. 標題的結尾不應該加上句號
 
@@ -31,6 +35,8 @@
 有個快速的檢驗方式，標題應該要能放入以下句子中：
 
 - If applied, this commit will *your subject line here*.
+
+如 If applied, this commit will *remove deprecated methods*.
 
 ## 6. 內文每行不應該超過 72 個字元
 

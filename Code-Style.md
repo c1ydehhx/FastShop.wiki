@@ -28,4 +28,4 @@ $ mypy {source_file_or_directory}
 
 ### Formatter
 
-使用 [Google JavaScript Coding Style](https://google.github.io/styleguide/jsguide.html)
+使用 [Google JavaScript Coding Style](https://google.github.io/styleguide/jsguide.html)，盡可能的能夠遵循這份 Coding Style 文件。

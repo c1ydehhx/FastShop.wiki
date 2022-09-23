@@ -19,7 +19,7 @@ FastShop 使用 [Docker](https://www.docker.com/) 來設置專案。
 - Mac OS
 
   - 你可以安裝 [Docker-Desktop](https://www.docker.com/) 來設置 Docker 環境，下載 [Intel Chip (x86)](https://desktop.docker.com/mac/main/amd64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module) 或者下載 [Apple Chip (M1/M2)](https://desktop.docker.com/mac/main/arm64/Docker.dmg?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module)。
-  - 使用 `.dmg` 點兩下即可完成安裝。
+  - 使用 `.dmg` 檔案點兩下即可完成安裝。
  
 ## Project 環境安裝
 

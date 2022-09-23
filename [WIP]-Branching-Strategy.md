@@ -1,38 +1,42 @@
-`main`, `frontend`, `backend`, `feature`, `hotfix`
+`main`, `develope`, `frontend`, `backend`, `feature`, `hotfix`
 
-# 待討論
-
-- [ ] 拆分前後端開發分支，讓他們在 `main` 上才第一次合併的話可能很常需要 hotfix，不過這也取決於我們一個開發週期的工作量、前後端的切割程度
+```
+                            /-> feature
+  /-> hotfix    /-> frontend 
+main -> develope 
+                \-> backend
+                            \-> feature
+```
 
 # Main branches
 
 以下 branch 會一直存在 (they should be *protected*)
 
 - `main`
+- `develope`
 - `frontend`
 - `backend`
 
-所有併入 `main` 的動作都必須經過 pull request 和 2 位以上的 reviewer approve。
-結束了一個週期的功能開發之後會併入 `main`。因為我們的前後端在不同的分支上開發，而我們的開發規模不必要再建立一個 `develope`，
-因此我們容許 `main` 上出現衝突，但須優先修復，盡量保持 production ready。
+所有併入 `main` 與 `develope` 的動作都必須經過 pull request 和 2 位以上的 reviewer approve。
+結束了一個週期的功能開發之後會併入 `develope`，進行整合測試，當通過後達成 release 的標準，才可併入 `main`，並將 major 或 minor 編號加 1。
 
 ## Development branches
 
 ### 開始新的開發週期
 
-當每次決定下一個週期要完成的 feature 之後，我們在 *GitHub Issues* 上新增一個 feature list 條列這些功能，而後`frontend` 和 `backend` 會將 `main` 併入以取得最新狀態，各自帶開進行開發。
+當每次決定下一個週期要完成的 feature 之後，我們在 *GitHub Issues* 上新增一個 feature list 條列這些功能，而後`frontend` 和 `backend` 會將 `develope` 併入以取得最新狀態，各自帶開進行開發。
 
 ```bash
 $ git checkout frontend
-$ git merge --no-ff main
+$ git merge --no-ff develope
 ```
 
 ### 結束開發週期
 
-當此週期的 feature list 上的項目都完成，且通過 CI workflow，我們稱「此週期開發結束」(前後端分開)，併入 `main`。
+當此週期的 feature list 上的項目都完成，且通過 CI workflow，我們稱「此週期開發結束」(前後端分開)，併入 `develope`。
 
 ```bash
-$ git checkout main
+$ git checkout develope
 $ git merge --no-ff frontend
 ```
 
@@ -62,7 +66,7 @@ $ git checkout -b 10-2-support-select-sql backend
 ### 結束一個新功能的開發
 
 當 feature 開發完成且通過 CI workflow 後，即可提出 pull request，並設定讓對應的 issue 在此 PR 成功併入後 close。
-須經過 1 位 reviewer approve 後才可併入對應的前後端分支。若導致 broken，必須解決後才可進行下個新功能的開發。
+須經過 1 位 reviewer approve 後才可併入對應的前後端分支。
 
 ```bash
 $ git checkout frontend
@@ -73,13 +77,13 @@ $ git merge --no-ff 10-add-search-bar
 
 hotfix 分支的命名：`hotfix-{issue number}-{hotfix description}`
 
-若併入 `main` 出現衝突，在發出 issue 後直接從 `main` 切出分支。
+當 release 的版本出現問題，在發出 issue 後直接從 `main` 切出 `hotfix` 分支。
 
 ```bash
-git checkout -b hotfix-11-fix-broken-api
+git checkout -b hotfix-11-fix-broken-api main
 ```
 
-修復完成後，此 `hotfix` 須併入 `main`, `frontend` 及 `backend`，來反映給開發中的分支。
+修復完成後，此 `hotfix` 須併入 `main`，並將 patch 編號加 1 ，同時也併入 `develope`, `frontend` 及 `backend`，來反映給開發中的分支。
 
 ```bash
 $ git checkout main
@@ -98,7 +102,7 @@ $ git branch -d hotfix-11-fix-broken-api
 
 ### 工具修改的 branches
 
-若要調整建置程序、引入新的工具等不相關於 feature 的修改，可在提出 issue 後，依照其作用層級直接從 `main`, `frontend`, `backend`，其命名為 `{issue number}-{description}`。這類分支的合併則同其母分支。
+若要調整建置程序、引入新的工具等不相關於 feature 的修改，可在提出 issue 後，依照其作用層級直接從 `develope`, `frontend`, `backend`，其命名為 `{issue number}-{description}`。這類分支的合併規範同其母分支。
 
 ### Branch of feature branches
 

@@ -28,4 +28,8 @@ $ mypy {source_file_or_directory}
 
 ### Formatter
 
-使用 [Google JavaScript Coding Style](https://google.github.io/styleguide/jsguide.html)，盡可能的能夠遵循這份 Coding Style 文件。
+使用 [Airbnb JavaScript Style](https://github.com/airbnb/javascript)，目前應該算是主流的 coding style。
+
+### Checker
+
+使用 [JSCS](https://jscs-dev.github.io/) 來確認所有的 `.jsx` 能夠遵循 [Airbnb JavaScript Style](https://github.com/airbnb/javascript)。
